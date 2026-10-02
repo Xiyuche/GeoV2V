@@ -1,0 +1,202 @@
+{
+  "source": "Author manuscript: sec/5_experiment.tex",
+  "source_sha256": "d86a3bb633ff89dc549ed32a566365617c77e36e17e11481afc5ec582b3d4d13",
+  "table1": {
+    "title": "Recorded-trajectory interpolation \u00b7 Waymo",
+    "paper_caption": "Comparison on real-world datasets (interpolation).",
+    "source_label": "tab:exp_real_interp",
+    "source_lines": [
+      53,
+      92
+    ],
+    "dataset": "Waymo",
+    "subsets": [
+      "static",
+      "dynamic"
+    ],
+    "metrics": {
+      "psnr": {
+        "direction": "higher",
+        "decimals": 2
+      },
+      "ssim": {
+        "direction": "higher",
+        "decimals": 3
+      },
+      "lpips": {
+        "direction": "lower",
+        "decimals": 3
+      }
+    },
+    "protocol": "Odd-indexed frames are used for training or conditioning. Even-indexed frames on the same original camera trajectory are held out exclusively for testing; PSNR, SSIM and LPIPS are evaluated against those recorded frames. No lateral-shift selector applies.",
+    "rows": [
+      {
+        "name": "FreeVS",
+        "paper_label": "FreeVS",
+        "annotation": "Bounding-box",
+        "static": {
+          "psnr": 22.77,
+          "ssim": 0.67,
+          "lpips": 0.35
+        },
+        "dynamic": {
+          "psnr": 21.78,
+          "ssim": 0.596,
+          "lpips": 0.362
+        }
+      },
+      {
+        "name": "OmniRe",
+        "paper_label": "OmniRe",
+        "annotation": "Bounding-box",
+        "static": {
+          "psnr": 24.1,
+          "ssim": 0.708,
+          "lpips": 0.252
+        },
+        "dynamic": {
+          "psnr": 23.73,
+          "ssim": 0.683,
+          "lpips": 0.237
+        }
+      },
+      {
+        "name": "EmerNeRF",
+        "paper_label": "EmerNeRF",
+        "annotation": "Bounding-box",
+        "static": {
+          "psnr": 24.92,
+          "ssim": 0.701,
+          "lpips": 0.245
+        },
+        "dynamic": {
+          "psnr": 23.91,
+          "ssim": 0.698,
+          "lpips": 0.304
+        }
+      },
+      {
+        "name": "StreetGS",
+        "paper_label": "StreetGS",
+        "annotation": "Bounding-box",
+        "static": {
+          "psnr": 24.37,
+          "ssim": 0.714,
+          "lpips": 0.239
+        },
+        "dynamic": {
+          "psnr": 23.54,
+          "ssim": 0.696,
+          "lpips": 0.256
+        }
+      },
+      {
+        "name": "StreetCrafter-V",
+        "paper_label": "StreetCrafter-V",
+        "annotation": "Bounding-box",
+        "static": {
+          "psnr": 19.46,
+          "ssim": 0.611,
+          "lpips": 0.353
+        },
+        "dynamic": {
+          "psnr": 18.92,
+          "ssim": 0.597,
+          "lpips": 0.353
+        }
+      },
+      {
+        "name": "DiST-4D",
+        "paper_label": "DiST-4D",
+        "annotation": "None",
+        "static": {
+          "psnr": 18.52,
+          "ssim": 0.566,
+          "lpips": 0.378
+        },
+        "dynamic": {
+          "psnr": 18.15,
+          "ssim": 0.563,
+          "lpips": 0.373
+        }
+      },
+      {
+        "name": "GeoV2V",
+        "paper_label": "Ours",
+        "annotation": "None",
+        "static": {
+          "psnr": 25.46,
+          "ssim": 0.716,
+          "lpips": 0.132
+        },
+        "dynamic": {
+          "psnr": 23.42,
+          "ssim": 0.692,
+          "lpips": 0.149
+        }
+      }
+    ]
+  },
+  "table4": {
+    "title": "Ablation \u00b7 Para4D at 2 m",
+    "source_label": "tab:exp_ablation",
+    "source_lines": [
+      166,
+      199
+    ],
+    "dataset": "Para4D",
+    "offset_m": 2,
+    "metrics": {
+      "psnr": {
+        "direction": "higher",
+        "decimals": 2
+      },
+      "ssim": {
+        "direction": "higher",
+        "decimals": 3
+      },
+      "lpips": {
+        "direction": "lower",
+        "decimals": 3
+      }
+    },
+    "rows": [
+      {
+        "name": "full priors",
+        "psnr": 23.88,
+        "ssim": 0.697,
+        "lpips": 0.051
+      },
+      {
+        "name": "w/o video",
+        "psnr": 23.28,
+        "ssim": 0.695,
+        "lpips": 0.052
+      },
+      {
+        "name": "w/o geometry (dense)",
+        "psnr": 17.18,
+        "ssim": 0.504,
+        "lpips": 0.124
+      },
+      {
+        "name": "w/o geometry (sparse)",
+        "psnr": 22.86,
+        "ssim": 0.668,
+        "lpips": 0.058
+      },
+      {
+        "name": "w/o geometry (both)",
+        "psnr": 16.45,
+        "ssim": 0.49,
+        "lpips": 0.128
+      },
+      {
+        "name": "w/o Para4D",
+        "psnr": 20.92,
+        "ssim": 0.593,
+        "lpips": 0.102
+      }
+    ]
+  }
+}

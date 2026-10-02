@@ -1,0 +1,776 @@
+{
+  "version": 1,
+  "created_for": "GeoV2V project page local preview",
+  "source_context": "Original ECCV 2026 supplementary videos supplied in this repository; no new inference was run.",
+  "source_hashes": {
+    "418/Supplementary_Material/GeoV2V_Main_Results.mp4": "9bfd50dc08f454947d50f20f116ef4d4905aa6337676e057835d75a35419c980",
+    "418/Supplementary_Material/Para4D_Dataset_Visualization_Simple.mp4": "a9ab05cd879fca5ba76b1f2d8dd5896e549fe78bb886648a33db1d5dafbf3cd0",
+    "418/Supplementary_Material/GeoV2V_Main_Comparison.mp4": "fdeee12e4fa3b773a66acb0bbebe98a0f1260f33c6fc92b787c1064830f7f812",
+    "418/Supplementary_Material/Para4D_Dataset_Visualization_Full_Cameras.mp4": "4cfd9eb46e4057cb0e8a5ba02c1122110878450c915a0811246a84384c2fb840",
+    "418/Supplementary_Material/GeoV2V_Tested_On_Para4D.mp4": "8d377410c4060139b988fc1b0b78e5cc07cc1a3cd1cca60b33211a3baed2a6dd",
+    "最新论文/overleaf-69a4f399287924273ceecf8e/src_new/Bullet_ECCV_sequence.jpg": "54fc3e067b04a32eb9e1df7c3a1c2081454d19b2a1cd8c0ccf0dfb38af91101f",
+    "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/more_results.jpg": "796269e977e7a3117cd4f93b343f570b1d90f039ca4a4f820ade4ee83819e9ff",
+    "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/Shift_Rotation.jpg": "baf42e24ea577e3f1dd0b92a5d7b7ac57cf7e8b2818514806f7e10b3966e78a1",
+    "最新论文/overleaf-69a4f399287924273ceecf8e/src/waymo_interp.png": "cb53911303f02d718fc07040ae76e12cc91d0615fbf0ca1b067591940d776030",
+    "最新论文/overleaf-69a4f399287924273ceecf8e/src/nuscenes_interp_2.png": "ea97b6c9f81aeece1b997803cfe010ec0833cf5e40b0b2dad8d32a4fd96959e1",
+    "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/carla_nvs_1.pdf": "bb4cb1bd66da218d049ac6bb0dea5a127fc60268ac805ff0495ed69c6c632e89",
+    "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/xld.png": "f4a556c8ed19da06d2c546ac46d2e45016ee4ae48e98e4e888865eaf380be76c",
+    "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/vae_fault.png": "553f3f64a0275b078529c6dc305566a613fa619336f42c4d4865f9388b101ea8",
+    "418/Supplementary_Material/ECCV2026_GeoV2V_Supplementary_Video_YouTube_1440p_150MB.mp4": "c7c0548ef99bafaa5c40aee3581f08a4c8e30e9fea2db7adf86ee2cadf8d781c"
+  },
+  "notes": [
+    "Clean crops remove embedded labels for modern page layout; accurate labels must be provided by the website or film.",
+    "No shifted-view ground-truth exists in the shown Waymo comparison. Recorded input is at 0 m and must not be labeled target-view GT.",
+    "Loop end-to-start is replay, not evidence of cyclic camera motion.",
+    "Image dimensions are original tile dimensions unless an explicit scale is recorded. Upscaling does not add source detail.",
+    "All 19 active image sources referenced by the final camera-ready main paper and supplementary LaTeX are exported in figures. New lossless figure masters retain source pixels; smaller previews are separate presentation assets."
+  ],
+  "clips": [
+    {
+      "name": "input-0m",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Comparison.mp4",
+      "start_seconds": 2.1,
+      "duration_seconds": 7.6,
+      "crop_xywh": [
+        1872,
+        60,
+        624,
+        300
+      ],
+      "description": "Original Waymo camera video at 0 m, synchronized with the three GeoV2V result clips.",
+      "method": "Waymo source",
+      "lateral_offset_m": 0,
+      "scale": null,
+      "original_labels_retained": false,
+      "path": "assets/video/input-0m.mp4",
+      "poster": "assets/video/input-0m-poster.jpg",
+      "bytes": 1083033,
+      "sha256": "6e13736be9939cfe112868bb2e0316425e1b8473b226d5331acd8881843b7ad8",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "result-1m",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Comparison.mp4",
+      "start_seconds": 2.1,
+      "duration_seconds": 7.6,
+      "crop_xywh": [
+        0,
+        60,
+        624,
+        300
+      ],
+      "description": "GeoV2V novel-view generation at 1 m lateral offset. Same source sequence and timestamp range as input-0m.",
+      "method": "GeoV2V",
+      "lateral_offset_m": 1,
+      "scale": null,
+      "original_labels_retained": false,
+      "path": "assets/video/result-1m.mp4",
+      "poster": "assets/video/result-1m-poster.jpg",
+      "bytes": 1112207,
+      "sha256": "e93e4aaf376f760ad6729314e75333cc876c75e9578327b44b85e059d7b01bf6",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "result-2m",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Comparison.mp4",
+      "start_seconds": 2.1,
+      "duration_seconds": 7.6,
+      "crop_xywh": [
+        624,
+        60,
+        624,
+        300
+      ],
+      "description": "GeoV2V novel-view generation at 2 m lateral offset. Same source sequence and timestamp range as input-0m.",
+      "method": "GeoV2V",
+      "lateral_offset_m": 2,
+      "scale": null,
+      "original_labels_retained": false,
+      "path": "assets/video/result-2m.mp4",
+      "poster": "assets/video/result-2m-poster.jpg",
+      "bytes": 1109457,
+      "sha256": "20b92f510729f238965c4d1587ce38fccd0f53ef29b36315acfa46c2be37779b",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "result-4m",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Comparison.mp4",
+      "start_seconds": 2.1,
+      "duration_seconds": 7.6,
+      "crop_xywh": [
+        1248,
+        60,
+        624,
+        300
+      ],
+      "description": "GeoV2V novel-view generation at 4 m lateral offset. Same source sequence and timestamp range as input-0m.",
+      "method": "GeoV2V",
+      "lateral_offset_m": 4,
+      "scale": null,
+      "original_labels_retained": false,
+      "path": "assets/video/result-4m.mp4",
+      "poster": "assets/video/result-4m-poster.jpg",
+      "bytes": 1132615,
+      "sha256": "bf90a1c366e18e57860f0b3f1ce52d09cd03f30cfb15ef7ce9168ec400c4c21f",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "hero",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Comparison.mp4",
+      "start_seconds": 2.1,
+      "duration_seconds": 7.6,
+      "crop_xywh": [
+        624,
+        60,
+        624,
+        300
+      ],
+      "description": "GeoV2V generated Waymo scene at 2 m lateral offset; this hero is the same actual experiment as result-2m.",
+      "method": "GeoV2V",
+      "lateral_offset_m": 2,
+      "scale": "1280:-2",
+      "original_labels_retained": false,
+      "path": "assets/video/hero.mp4",
+      "poster": "assets/video/hero-poster.jpg",
+      "bytes": 3006594,
+      "sha256": "fe0c75b4f0c474720f178d6a4a0c3eb4b5b96afd3344f6bca074d4f687621a6f",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "comparison-reconstruction",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Comparison.mp4",
+      "start_seconds": 2.1,
+      "duration_seconds": 7.6,
+      "crop_xywh": null,
+      "description": "Original labeled comparison grid: rows GeoV2V, StreetGS, OmniRe, EmerNeRF; columns 1 m, 2 m, 4 m, input at 0 m.",
+      "method": "multiple",
+      "lateral_offset_m": null,
+      "scale": "1872:1080",
+      "original_labels_retained": true,
+      "path": "assets/video/comparison-reconstruction.mp4",
+      "poster": "assets/video/comparison-reconstruction-poster.jpg",
+      "bytes": 11003350,
+      "sha256": "8fc65f2bde747f2fcb4f56bfef3af87a0644accc6aeede838c05ff7dd394b493",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "comparison-generation",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Comparison.mp4",
+      "start_seconds": 12.0,
+      "duration_seconds": 7.5,
+      "crop_xywh": null,
+      "description": "Original labeled comparison grid: rows GeoV2V, StreetCrafter, FreeVS (lower half only), DiST-4D; columns 1 m, 2 m, 4 m, input at 0 m.",
+      "method": "multiple",
+      "lateral_offset_m": null,
+      "scale": "1872:1080",
+      "original_labels_retained": true,
+      "path": "assets/video/comparison-generation.mp4",
+      "poster": "assets/video/comparison-generation-poster.jpg",
+      "bytes": 11196603,
+      "sha256": "25baa9c8d3cb5069251b658b3ea3d981249c852ca6f00d1bee4623c7f2025617",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "waymo-overview",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Results.mp4",
+      "start_seconds": 0.0,
+      "duration_seconds": 10.0,
+      "crop_xywh": null,
+      "description": "Original labeled two-scene paired display: GeoV2V shifted view at left; recorded Waymo view at right. The source does not specify offset magnitudes for this section.",
+      "method": "GeoV2V and Waymo source",
+      "lateral_offset_m": null,
+      "scale": null,
+      "original_labels_retained": true,
+      "path": "assets/video/waymo-overview.mp4",
+      "poster": "assets/video/waymo-overview-poster.jpg",
+      "bytes": 7304258,
+      "sha256": "bdebfbe6b1873208e47a2668db6b8356da75fee9a765b3f8c420bebdc4b10fb3",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "rain-triptych",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Results.mp4",
+      "start_seconds": 10.6,
+      "duration_seconds": 10.0,
+      "crop_xywh": [
+        0,
+        240,
+        1248,
+        240
+      ],
+      "description": "Rainy Waymo scene, original labeled triptych: target left at 2 m, input at 0 m, target right at 2 m. Target columns are generated results, not ground-truth targets.",
+      "method": "GeoV2V and Waymo source",
+      "lateral_offset_m": 2,
+      "scale": null,
+      "original_labels_retained": true,
+      "path": "assets/video/rain-triptych.mp4",
+      "poster": "assets/video/rain-triptych-poster.jpg",
+      "bytes": 881256,
+      "sha256": "9d8d9e20e836aa05dba642aca2517c78e08d5e38a2fefca7a92137c060c61521",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "rain-input",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Results.mp4",
+      "start_seconds": 10.6,
+      "duration_seconds": 10.0,
+      "crop_xywh": [
+        430,
+        286,
+        388,
+        188
+      ],
+      "description": "Rainy Waymo input at 0 m from center panel of the original triptych.",
+      "method": "Waymo source",
+      "lateral_offset_m": 0,
+      "scale": null,
+      "original_labels_retained": false,
+      "path": "assets/video/rain-input.mp4",
+      "poster": "assets/video/rain-input-poster.jpg",
+      "bytes": 262974,
+      "sha256": "e05dc354bceb36c018f673d76664d03c48222c511ee25f2f6e3fd90df7af0002",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "rain-left-2m",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Results.mp4",
+      "start_seconds": 10.6,
+      "duration_seconds": 10.0,
+      "crop_xywh": [
+        0,
+        286,
+        414,
+        188
+      ],
+      "description": "GeoV2V rainy-scene novel-view video at 2 m left shift; cropped from original left target panel.",
+      "method": "GeoV2V",
+      "lateral_offset_m": -2,
+      "scale": null,
+      "original_labels_retained": false,
+      "path": "assets/video/rain-left-2m.mp4",
+      "poster": "assets/video/rain-left-2m-poster.jpg",
+      "bytes": 210052,
+      "sha256": "3c680b93492693475a283026eaa65c0a78e5367e453d6e2ab2db07e14ee5095b",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "rain-right-2m",
+      "source": "418/Supplementary_Material/GeoV2V_Main_Results.mp4",
+      "start_seconds": 10.6,
+      "duration_seconds": 10.0,
+      "crop_xywh": [
+        828,
+        286,
+        420,
+        188
+      ],
+      "description": "GeoV2V rainy-scene novel-view video at 2 m right shift; cropped from original right target panel.",
+      "method": "GeoV2V",
+      "lateral_offset_m": 2,
+      "scale": null,
+      "original_labels_retained": false,
+      "path": "assets/video/rain-right-2m.mp4",
+      "poster": "assets/video/rain-right-2m-poster.jpg",
+      "bytes": 233449,
+      "sha256": "1551a0c48827dd5b5721a6df3f0362401bf6ef2716019bff63f38027fa27d32a",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "para4d-lanes",
+      "source": "418/Supplementary_Material/Para4D_Dataset_Visualization_Simple.mp4",
+      "start_seconds": 0.0,
+      "duration_seconds": 8.0,
+      "crop_xywh": null,
+      "description": "Para4D dataset capture showing seven synchronized lateral positions, left 4/2/1 m, reference 0 m, right 1/2/4 m. Three dynamic scenes shown by rows. Captured reference data, not model results.",
+      "method": "Para4D simulator capture",
+      "lateral_offset_m": null,
+      "scale": null,
+      "original_labels_retained": true,
+      "path": "assets/video/para4d-lanes.mp4",
+      "poster": "assets/video/para4d-lanes-poster.jpg",
+      "bytes": 5105826,
+      "sha256": "7fa2012a1b3f76969c51241e3ae3c611537a1b8a84b24d073c154df0ea8d39b3",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "para4d-rigs",
+      "source": "418/Supplementary_Material/Para4D_Dataset_Visualization_Full_Cameras.mp4",
+      "start_seconds": 0.0,
+      "duration_seconds": 25.1,
+      "crop_xywh": null,
+      "description": "Full Para4D dataset visualization: seven synchronized parallel-lane rigs, each with five camera views, under dynamic urban scene evolution. Captured reference data, not model results.",
+      "method": "Para4D simulator capture",
+      "lateral_offset_m": null,
+      "scale": null,
+      "original_labels_retained": true,
+      "path": "assets/video/para4d-rigs.mp4",
+      "poster": "assets/video/para4d-rigs-poster.jpg",
+      "bytes": 17590136,
+      "sha256": "cd8ce2254ac594dde8cf2c0989e5e839d0f475b02a1de10eaa7f5e86dd5308f4",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "name": "para4d-results",
+      "source": "418/Supplementary_Material/GeoV2V_Tested_On_Para4D.mp4",
+      "start_seconds": 0.0,
+      "duration_seconds": 8.1,
+      "crop_xywh": null,
+      "description": "Original labeled Para4D evaluation: first row input at 0 m, followed by GeoV2V outputs at 4 m, 2 m, 1 m. Five source camera views span columns.",
+      "method": "GeoV2V and Para4D source",
+      "lateral_offset_m": null,
+      "scale": null,
+      "original_labels_retained": true,
+      "path": "assets/video/para4d-results.mp4",
+      "poster": "assets/video/para4d-results-poster.jpg",
+      "bytes": 3891989,
+      "sha256": "230e81cf1b90ce768380fd02a04c3bb0680889a6e5c673dd2605e0d09d3d1e78",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": false,
+      "crf": 19
+    },
+    {
+      "path": "assets/video/matched-source.mp4",
+      "sha256": "17a9c79f4baba3c79d51e964f09221758916cc3b0165d1b341d4d6629860a24d",
+      "source": "gt.zip/gt/010_FRONT.mp4",
+      "transform": "81 original frames retimed to 5 fps; full 832x480 framing",
+      "segment": "1191788760630624072_3880_000_3900_000"
+    },
+    {
+      "path": "assets/video/matched-1m.mp4",
+      "sha256": "f13d4ce70c9c41b1917075caaafe0622633b4f9fd0629fc231d75f78f2bbaffb",
+      "source": "video_result(1).zip/video_result/ours_1.mp4",
+      "transform": "81 original frames retimed to 5 fps; full 832x480 framing",
+      "segment": "1191788760630624072_3880_000_3900_000"
+    },
+    {
+      "path": "assets/video/matched-2m.mp4",
+      "sha256": "14af80cd1720b323f0efc1449809e7f8998b1d520f5a266603d98e6d928f4d22",
+      "source": "video_result(1).zip/video_result/ours_2.mp4",
+      "transform": "81 original frames retimed to 5 fps; full 832x480 framing",
+      "segment": "1191788760630624072_3880_000_3900_000"
+    },
+    {
+      "path": "assets/video/matched-4m.mp4",
+      "sha256": "97a63d95eb31081afde89bcb20108106620bbe5d8ce0d5015fa6e2bf4548a1a7",
+      "source": "video_result(1).zip/video_result/ours_4.mp4",
+      "transform": "81 original frames retimed to 5 fps; full 832x480 framing",
+      "segment": "1191788760630624072_3880_000_3900_000"
+    },
+    {
+      "name": "para4d-directions",
+      "source": "418/Supplementary_Material/Para4D_Dataset_Visualization_Simple.mp4",
+      "start_seconds": 8.1,
+      "duration_seconds": 8.033333333333333,
+      "frame_count": 241,
+      "fps": 30,
+      "dimensions": [
+        1690,
+        720
+      ],
+      "crop_xywh": null,
+      "scale": null,
+      "original_labels_retained": true,
+      "audio": true,
+      "crf": 19,
+      "preset": "medium",
+      "path": "assets/video/para4d-directions.mp4",
+      "poster": "assets/video/para4d-directions-poster.jpg",
+      "bytes": 6137474,
+      "sha256": "e1ea185871cd185d78f5788786a5343a12939f89474a69a5572a76ae11145115",
+      "source_sha256": "a9ab05cd879fca5ba76b1f2d8dd5896e549fe78bb886648a33db1d5dafbf3cd0",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "faststart": true,
+      "start_frame": 243,
+      "end_frame_exclusive": 484,
+      "description": "All remaining frames of the original Simple supplementary video after its exact transition at 8.1 s: five camera directions for three dynamic CARLA scenes. Full original framing is retained.",
+      "method": "Para4D synchronized capture",
+      "audio_export": "Remaining original audio decoded from 8.1 s and encoded as AAC 96 kbps.",
+      "validation": {
+        "source_video_frames": 484,
+        "export_video_frames": 241,
+        "first_source_frame": 243,
+        "full_decode": "passed_without_errors"
+      }
+    },
+    {
+      "name": "original-supplement",
+      "source": "418/Supplementary_Material/ECCV2026_GeoV2V_Supplementary_Video_YouTube_1440p_150MB.mp4",
+      "start_seconds": 0,
+      "duration_seconds": 90.13333333333334,
+      "frame_count": 2704,
+      "fps": 30,
+      "dimensions": [
+        2496,
+        1440
+      ],
+      "crop_xywh": null,
+      "scale": null,
+      "original_labels_retained": true,
+      "audio": true,
+      "crf": 22,
+      "preset": "medium",
+      "path": "assets/video/original-supplement.mp4",
+      "poster": "assets/video/original-supplement-poster.jpg",
+      "bytes": 59680786,
+      "sha256": "d5603d63bc8a21071674f5b97a157b833f11cd35e987af09eb7a1242d54e5d23",
+      "source_sha256": "c7c0548ef99bafaa5c40aee3581f08a4c8e30e9fea2db7adf86ee2cadf8d781c",
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "faststart": true,
+      "untrimmed": true,
+      "maxrate": "6M",
+      "bufsize": "12M",
+      "description": "Full original 90.1333 s combined supplementary video, encoded for web delivery. Contains Main Comparison, Main Results, Tested On Para4D, Simple dataset visualization, and Full Cameras dataset visualization in that order. All 2704 original frames, original framing and labels, and original AAC audio are retained. Separate from the newly authored explainer film.",
+      "method": "Original supplementary compilation",
+      "audio_export": "Original AAC packet data copied without re-encoding. Source and export audio-packet MD5 are identical.",
+      "audio_packet_md5": "5f73f41996d485c8778a2e5d7b48c29c",
+      "validation": {
+        "source_video_frames": 2704,
+        "export_video_frames": 2704,
+        "original_audio_packets_identical": true,
+        "full_decode": "passed_without_errors",
+        "under100MB": true
+      }
+    }
+  ],
+  "figures": [
+    {
+      "path": "assets/images/pipeline.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_cr/pipeline.pdf",
+      "dimensions": [
+        3400,
+        1452
+      ],
+      "original_download": "assets/images/pipeline.pdf",
+      "export": "PDF rendered with Poppler; RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/overview.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_cr/overview.pdf",
+      "dimensions": [
+        3400,
+        1108
+      ],
+      "original_download": "assets/images/overview.pdf",
+      "export": "PDF rendered with Poppler; RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/geometry-priors.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_new/Geo_Preprocess_final_cropped.pdf",
+      "dimensions": [
+        3000,
+        1082
+      ],
+      "original_download": "assets/images/geometry-priors.pdf",
+      "export": "PDF rendered with Poppler; RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/para4d.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_new/Para4D.png",
+      "dimensions": [
+        2598,
+        930
+      ],
+      "original_download": null,
+      "export": "RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/lighting-comparison.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_new/light.jpg",
+      "dimensions": [
+        4060,
+        2605
+      ],
+      "original_download": null,
+      "export": "RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/qualitative-comparison.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_cr/ECCV-2026-bullet_compressed_3000w.jpg",
+      "dimensions": [
+        3000,
+        2807
+      ],
+      "original_download": null,
+      "export": "RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/motivation.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_cr/motivation.jpg",
+      "dimensions": [
+        4300,
+        3502
+      ],
+      "original_download": null,
+      "export": "RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/ablation.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src/abl.drawio.png",
+      "dimensions": [
+        3378,
+        563
+      ],
+      "original_download": null,
+      "export": "RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/limitations.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/limitation.png",
+      "dimensions": [
+        3327,
+        565
+      ],
+      "original_download": null,
+      "export": "RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/para4d-multiview.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/carla_multi_view.pdf",
+      "dimensions": [
+        2558,
+        3000
+      ],
+      "original_download": "assets/images/para4d-multiview.pdf",
+      "export": "PDF rendered with Poppler; RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/para4d-lane-supervision.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/carla_multi_shifted.pdf",
+      "dimensions": [
+        2379,
+        3000
+      ],
+      "original_download": "assets/images/para4d-lane-supervision.pdf",
+      "export": "PDF rendered with Poppler; RGB WebP quality94"
+    },
+    {
+      "path": "assets/images/dynamic-lighting-sequence.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_new/Bullet_ECCV_sequence.jpg",
+      "dimensions": [
+        4987,
+        1342
+      ],
+      "original_download": null,
+      "export": "Original RGB pixels preserved as lossless WebP; no crop, resize, retouching or relabeling.",
+      "source_sha256": "54fc3e067b04a32eb9e1df7c3a1c2081454d19b2a1cd8c0ccf0dfb38af91101f",
+      "sha256": "e39003a4fca80fc5fdfcda77fdc4c094fca8aedb943db76db753dd9a4d085532",
+      "bytes": 2638098,
+      "preview": {
+        "path": "assets/images/dynamic-lighting-sequence-preview.webp",
+        "dimensions": [
+          960,
+          258
+        ],
+        "bytes": 42098,
+        "sha256": "92955fcc8f6ec5ad478a1b9b4db22bbfbc065c00809efe462acb3514465475d0",
+        "export": "Aspect-preserving 960 px maximum-edge thumbnail only; full-resolution original export remains linked separately."
+      }
+    },
+    {
+      "path": "assets/images/more-waymo-results.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/more_results.jpg",
+      "dimensions": [
+        3315,
+        2035
+      ],
+      "original_download": null,
+      "export": "Original RGB pixels preserved as lossless WebP; no crop, resize, retouching or relabeling.",
+      "source_sha256": "796269e977e7a3117cd4f93b343f570b1d90f039ca4a4f820ade4ee83819e9ff",
+      "sha256": "873ecc6b0c7b6c74ff0253ceb14dbe8a77de4edb116a50293427ea6cee1f93a2",
+      "bytes": 4902916,
+      "preview": {
+        "path": "assets/images/more-waymo-results-preview.webp",
+        "dimensions": [
+          960,
+          589
+        ],
+        "bytes": 135604,
+        "sha256": "82a3b6181bd06d13e3a8bbc463537f8a020cb94c2bad487a3f91cc421fecdbcd",
+        "export": "Aspect-preserving 960 px maximum-edge thumbnail only; full-resolution original export remains linked separately."
+      }
+    },
+    {
+      "path": "assets/images/translation-rotation.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/Shift_Rotation.jpg",
+      "dimensions": [
+        3365,
+        4291
+      ],
+      "original_download": null,
+      "export": "Original RGB pixels preserved as lossless WebP; no crop, resize, retouching or relabeling.",
+      "source_sha256": "baf42e24ea577e3f1dd0b92a5d7b7ac57cf7e8b2818514806f7e10b3966e78a1",
+      "sha256": "3f3cdc1e3c8ba49015496a4fe949bcb468b6ce68ab9f4833d94fe04941c070e3",
+      "bytes": 8701202,
+      "preview": {
+        "path": "assets/images/translation-rotation-preview.webp",
+        "dimensions": [
+          753,
+          960
+        ],
+        "bytes": 167924,
+        "sha256": "d87568166b52297d8afcdc859073cff4149ecca5687915269fbb06268f654520",
+        "export": "Aspect-preserving 960 px maximum-edge thumbnail only; full-resolution original export remains linked separately."
+      }
+    },
+    {
+      "path": "assets/images/waymo-interpolation.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src/waymo_interp.png",
+      "dimensions": [
+        4292,
+        1210
+      ],
+      "original_download": null,
+      "export": "Original RGB pixels preserved as lossless WebP; no crop, resize, retouching or relabeling.",
+      "source_sha256": "cb53911303f02d718fc07040ae76e12cc91d0615fbf0ca1b067591940d776030",
+      "sha256": "5e0a8795249d9598c9ea49f6ba6fac41419bfe356679a4f4906c67a015f2ccc7",
+      "bytes": 2399824,
+      "preview": {
+        "path": "assets/images/waymo-interpolation-preview.webp",
+        "dimensions": [
+          960,
+          271
+        ],
+        "bytes": 52456,
+        "sha256": "ea4e4ff19ff8732691ae8b83202f9a051732aeff3e8c5bce70ccf30cf52fccd7",
+        "export": "Aspect-preserving 960 px maximum-edge thumbnail only; full-resolution original export remains linked separately."
+      }
+    },
+    {
+      "path": "assets/images/nuscenes-interpolation.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src/nuscenes_interp_2.png",
+      "dimensions": [
+        3556,
+        3215
+      ],
+      "original_download": null,
+      "export": "Original RGB pixels preserved as lossless WebP; no crop, resize, retouching or relabeling.",
+      "source_sha256": "ea97b6c9f81aeece1b997803cfe010ec0833cf5e40b0b2dad8d32a4fd96959e1",
+      "sha256": "59822f545f2f993be907935406800a702784dc7e5c9c96a465819744afcafd67",
+      "bytes": 5412974,
+      "preview": {
+        "path": "assets/images/nuscenes-interpolation-preview.webp",
+        "dimensions": [
+          960,
+          868
+        ],
+        "bytes": 153176,
+        "sha256": "415674ba78bce33915ebf226150d3d2cd08f4e4ef9bc8721736bda0f0e0fc8da",
+        "export": "Aspect-preserving 960 px maximum-edge thumbnail only; full-resolution original export remains linked separately."
+      }
+    },
+    {
+      "path": "assets/images/para4d-qualitative.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/carla_nvs_1.pdf",
+      "dimensions": [
+        3400,
+        3090
+      ],
+      "original_download": "assets/images/para4d-qualitative.pdf",
+      "export": "Original PDF rendered once with Poppler at 3400 px width; RGB lossless WebP; original PDF retained.",
+      "source_sha256": "bb4cb1bd66da218d049ac6bb0dea5a127fc60268ac805ff0495ed69c6c632e89",
+      "sha256": "741e831368d029b0b7bcf6c4b77a6b37154b5883e2b4059b08955862bf609966",
+      "bytes": 6495884,
+      "preview": {
+        "path": "assets/images/para4d-qualitative-preview.webp",
+        "dimensions": [
+          960,
+          872
+        ],
+        "bytes": 148128,
+        "sha256": "50e7c5311db9ba0b03e986da1cb50b7924b756f807668da84c35761c240fb313",
+        "export": "Aspect-preserving 960 px maximum-edge thumbnail only; full-resolution original export remains linked separately."
+      }
+    },
+    {
+      "path": "assets/images/xld-static-scenes.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/xld.png",
+      "dimensions": [
+        2436,
+        471
+      ],
+      "original_download": null,
+      "export": "Original RGB pixels preserved as lossless WebP; no crop, resize, retouching or relabeling.",
+      "source_sha256": "f4a556c8ed19da06d2c546ac46d2e45016ee4ae48e98e4e888865eaf380be76c",
+      "sha256": "f82ab1f97f0020b4bc4e0a09e4c3f22d68cbe71224a206e0511ce03a9d3d8016",
+      "bytes": 399442,
+      "preview": {
+        "path": "assets/images/xld-static-scenes-preview.webp",
+        "dimensions": [
+          960,
+          186
+        ],
+        "bytes": 21802,
+        "sha256": "c8be0b1baa3e6e984ed1de79c285f957a69189373308b0e2aee4c395890022ea",
+        "export": "Aspect-preserving 960 px maximum-edge thumbnail only; full-resolution original export remains linked separately."
+      }
+    },
+    {
+      "path": "assets/images/vae-temporal-artifacts.webp",
+      "source": "最新论文/overleaf-69a4f399287924273ceecf8e/src_supp/vae_fault.png",
+      "dimensions": [
+        3103,
+        1094
+      ],
+      "original_download": null,
+      "export": "Original RGB pixels preserved as lossless WebP; no crop, resize, retouching or relabeling.",
+      "source_sha256": "553f3f64a0275b078529c6dc305566a613fa619336f42c4d4865f9388b101ea8",
+      "sha256": "4dcc0c906d50aef18a281a5e1de79cda4dc214bf83d633c1f43afe6c511bcba7",
+      "bytes": 1799770,
+      "preview": {
+        "path": "assets/images/vae-temporal-artifacts-preview.webp",
+        "dimensions": [
+          960,
+          338
+        ],
+        "bytes": 55698,
+        "sha256": "f90ddb87e1844b7aa60803ac8b0b21b7871e565681557fa315601d2d179e226d",
+        "export": "Aspect-preserving 960 px maximum-edge thumbnail only; full-resolution original export remains linked separately."
+      }
+    }
+  ]
+}

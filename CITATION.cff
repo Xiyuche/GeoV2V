@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use GeoV2V, please cite the published paper below."
+type: software
+title: "GeoV2V project page and animated explanation"
+url: "https://xiyuche.github.io/GeoV2V/"
+repository-code: "https://github.com/Xiyuche/GeoV2V"
+authors:
+  - family-names: Xi
+    given-names: Yuchen
+    orcid: "https://orcid.org/0009-0008-0595-1151"
+  - family-names: Guo
+    given-names: Yuhan
+    orcid: "https://orcid.org/0009-0008-5469-0269"
+  - family-names: Hou
+    given-names: Chenwei
+    orcid: "https://orcid.org/0009-0000-8232-5199"
+  - family-names: Liu
+    given-names: Zixu
+    orcid: "https://orcid.org/0009-0002-1821-7745"
+  - family-names: Fang
+    given-names: Jin
+    orcid: "https://orcid.org/0000-0002-7947-6807"
+  - family-names: Liu
+    given-names: Jason
+    orcid: "https://orcid.org/0009-0008-3689-986X"
+  - family-names: Yang
+    given-names: Ruigang
+    orcid: "https://orcid.org/0000-0001-5296-6307"
+preferred-citation:
+  type: conference-paper
+  title: "GeoV2V: Geometry-Grounded Video Diffusion Model for Driving Scene Generation"
+  authors:
+    - family-names: Xi
+      given-names: Yuchen
+    - family-names: Guo
+      given-names: Yuhan
+    - family-names: Hou
+      given-names: Chenwei
+    - family-names: Liu
+      given-names: Zixu
+    - family-names: Fang
+      given-names: Jin
+    - family-names: Liu
+      given-names: Jason
+    - family-names: Yang
+      given-names: Ruigang
+  collection-title: "Computer Vision – ECCV 2026"
+  collection-type: proceedings
+  year: 2026
+  volume: 17012
+  start: 656
+  end: 673
+  publisher:
+    name: "Springer Nature Switzerland"
+  doi: "10.1007/978-3-032-37044-0_36"

@@ -1,0 +1,56 @@
+{
+  "edition": "signature89",
+  "duration": 89,
+  "fps": 30,
+  "frames": 2670,
+  "chapters": [
+    {
+      "t": 0,
+      "label": "Change the view. Keep the dynamics."
+    },
+    {
+      "t": 5,
+      "label": "Why image formation is difficult"
+    },
+    {
+      "t": 12,
+      "label": "Complete video context"
+    },
+    {
+      "t": 24.2,
+      "label": "Measured geometry"
+    },
+    {
+      "t": 30.7,
+      "label": "One scene, three target views"
+    },
+    {
+      "t": 37.466667,
+      "label": "Para4D: captured training pairs"
+    },
+    {
+      "t": 46.633333,
+      "label": "Para4D: dense multi-view capture"
+    },
+    {
+      "t": 51.2,
+      "label": "Two priors, one video context"
+    },
+    {
+      "t": 63,
+      "label": "Dynamics across viewpoints"
+    },
+    {
+      "t": 71.2,
+      "label": "The event is temporal"
+    },
+    {
+      "t": 78.5,
+      "label": "Changing illumination and optical effects"
+    },
+    {
+      "t": 84,
+      "label": "GeoV2V"
+    }
+  ]
+}

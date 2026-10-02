@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#080a0e">
+<title>GeoV2V — Change the view. Keep the dynamics.</title>
+<meta name="description" content="Watch the 89-second GeoV2V film: complex image formation, complete video conditioning, synchronized training pairs and dynamic novel-view generation. ECCV 2026.">
+<link rel="canonical" href="https://xiyuche.github.io/GeoV2V/film/"><link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="player.css">
+</head>
+<body>
+<a class="skip" href="#film">Skip to film</a>
+<header><a class="brand" href="../">GeoV2V<span> / </span></a><a href="../">Back to the research ↗</a></header>
+<main>
+<div class="intro"><div><p class="eyebrow">THE RESEARCH FILM / ECCV 2026</p><h1>Change the view.<br><span>Keep the dynamics.</span></h1></div><p class="format">1080P · SILENT EDITION<br>ENGLISH / 中文 SUBTITLES</p></div>
+<div class="screen"><video id="film" controls playsinline preload="metadata" poster="poster.jpg" aria-label="GeoV2V animated research explanation"><source src="../assets/video/geov2v-explainer.mp4" type="video/mp4"><track kind="captions" src="captions-en.vtt" srclang="en" label="English"><track kind="subtitles" src="captions-zh.vtt" srclang="zh" label="中文字幕">Your browser does not support video. <a href="../assets/video/geov2v-explainer.mp4">Download the film.</a></video></div>
+<nav class="chapters" aria-label="Film chapters" id="chapters"></nav>
+<div class="links"><a href="../assets/video/geov2v-explainer.mp4" download>Download the film ↓</a><a href="geov2v-en.srt" download>English subtitles ↓</a><a href="geov2v-zh.srt" download>中文字幕 ↓</a><a href="production.md">How this film was made ↗</a></div>
+<div class="context"><p><strong>One source. A new view. The same evolving scene.</strong> Follow complex image formation into complete-video conditioning, measured geometry, synchronized Para4D training pairs and the original dynamic results.</p><details><summary>About the scientific illustrations</summary><p>The image-formation layers illustrate the paper's motivation. The Para4D camera diagram explains synchronized CARLA capture; the captured target supplies training supervision. The measured real-world sequence corresponds to Waymo segment 1191788760630624072_3880_000_3900_000. Reconstructed camera projections explain the geometry; they are not the recovered inference intermediates. Model pathways illustrate information access, not measured attention weights. Turning-signal evidence uses selected frames from the published paper. All displayed model outputs come from the original research materials.</p><a href="../assets/geometry/NOTICE.md">Data attribution</a> · <a href="../assets/geometry/main-result/README.md">Scene correspondence</a></details></div>
+<footer><span>GEOV2V / ECCV 2026</span><a href="../assets/papers/geov2v-author-manuscript.pdf">Read the paper ↗</a></footer>
+</main>
+<script type="module">
+const video=document.querySelector('#film'),nav=document.querySelector('#chapters');
+const stamp=t=>`${String(Math.floor(t/60)).padStart(2,'0')}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let buttons=[];
+const update=()=>{let active=-1;buttons.forEach((b,i)=>{if(video.currentTime>=Number(b.dataset.time))active=i});buttons.forEach((b,i)=>{b.classList.toggle('active',i===active);if(i===active)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')})};
+fetch('storyboard.json').then(r=>{if(!r.ok)throw Error('chapters');return r.json()}).then(s=>{for(const item of s.chapters){const b=document.createElement('button');b.type='button';b.dataset.time=item.t;b.textContent=`${stamp(item.t)} / ${item.label}`;b.addEventListener('click',()=>{video.currentTime=item.t;video.play().catch(()=>{})});nav.append(b)}buttons=[...nav.children];update()}).catch(()=>{nav.hidden=true});
+video.addEventListener('timeupdate',update);
+const start=Number(new URLSearchParams(location.search).get('t'));if(Number.isFinite(start)&&start>0)video.addEventListener('loadedmetadata',()=>{video.currentTime=Math.min(start,video.duration-.05)},{once:true});
+</script>
+</body></html>
